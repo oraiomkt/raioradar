@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updatedAt": "2026-11-16",
-    "weekNote": "Destaques: COBEE (16 e 17), CONIPC com hackathon em Canoas (25 e 26), o novo Technow do Bem da SUCESU-RS, gratuito, no dia 27, e o TDC Experience em dezembro. De janeiro a meados de fevereiro ainda não há eventos confirmados no RS em processos, energia e saneamento.",
-    "window": "2026-11-16 a 2027-02-16"
+    "updatedAt": "2026-11-23",
+    "weekNote": "Semana cheia: governança de IA e dados na Fundatec (24), hackathon em Canoas (25 e 26), Technow do Bem gratuito (27) e, em dezembro, o TDC Experience (9 e 10). De meados de dezembro a fevereiro ainda não há eventos confirmados no RS em processos, energia e saneamento.",
+    "window": "2026-11-23 a 2027-02-23"
   },
   "events": [
     {
@@ -28,7 +28,8 @@
       "url": "https://www.sympla.com.br/evento/esquenta-tdc-ia-agentica-na-pratica-desafios-da-adocao-da-ia-que-decide-sozinha/3608669",
       "venue": "Instituto Caldeira",
       "why": "Palestra de um Java Champion (IBM) sobre agentes de IA e painel sobre levar IA da experimentação para a operação. Tem workshop de sistemas multiagentes da FIAP com vagas limitadas e inscrição separada.",
-      "id": "esquenta-tdc-ia-agentica-2026-11-04"
+      "id": "esquenta-tdc-ia-agentica-2026-11-04",
+      "pick": false
     },
     {
       "id": "abpmp-bpm-day-rs-2026",
@@ -113,7 +114,8 @@
       "why": "Encontro de gestão de projetos que discute como a IA muda o trabalho de quem lidera equipes e entrega resultados. Vale para gerentes de projetos, líderes de processos e de operação.",
       "url": "https://www.sympla.com.br/evento/pmi-rs-summit-2026/3503520",
       "source": "Sympla / PMI-RS",
-      "addedAt": "2026-10-30"
+      "addedAt": "2026-10-30",
+      "pick": false
     },
     {
       "addedAt": "2026-10-30",
@@ -125,7 +127,7 @@
       "end": "2026-11-17",
       "format": "presencial",
       "km": 1100,
-      "pick": true,
+      "pick": false,
       "price": "a confirmar",
       "short": "COBEE 2026",
       "source": "Cenário Energia",
@@ -168,7 +170,8 @@
       "url": "https://www.sympla.com.br/evento/expoindustrial-sul-2026/3486582",
       "venue": "Expocentro Edmundo Doubrawa",
       "why": "Feira de automação e Indústria 4.0 com seminário de manutenção e confiabilidade e o Encontro do Programa 5S e Excelência Operacional, bom para a frente de processos.",
-      "id": "expoindustrial-sul-2026"
+      "id": "expoindustrial-sul-2026",
+      "pick": false
     },
     {
       "addedAt": "2026-10-30",
@@ -191,7 +194,37 @@
       "uf": "EUA",
       "url": "https://ignite.microsoft.com/",
       "why": "Conferência anual da Microsoft sobre IA, Azure e segurança. A participação virtual é gratuita e serve bem para quem estuda Azure ou leva IA para a empresa.",
-      "id": "microsoft-ignite-2026"
+      "id": "microsoft-ignite-2026",
+      "pick": false
+    },
+    {
+      "id": "fundatec-ia-dados-sensiveis-governanca-2026",
+      "title": "IA & Dados Sensíveis: O Desafio da Governança",
+      "short": "IA e dados sensíveis",
+      "start": "2026-11-24",
+      "end": "2026-11-24",
+      "time": "19h–21h",
+      "venue": "Fundatec (Rua Prof. Cristiano Fischer, 2012, Partenon)",
+      "city": "Porto Alegre",
+      "uf": "RS",
+      "km": 27,
+      "format": "presencial",
+      "price": "a confirmar",
+      "priceNote": "inscrição pela Sympla",
+      "themes": [
+        "ia",
+        "ti",
+        "processos"
+      ],
+      "audience": [
+        "ti",
+        "processos"
+      ],
+      "why": "Noite curta para quem precisa colocar regras no uso de IA dentro da empresa: aspectos jurídicos, governança de IA e governança de dados, com painel de empresas gaúchas de software. Bom para gestores de TI, dados e compliance.",
+      "url": "https://www.sympla.com.br/evento/ia-dados-sensiveis-o-desafio-da-governanca/3646178",
+      "source": "Sympla",
+      "addedAt": "2026-11-23",
+      "pick": false
     },
     {
       "addedAt": "2026-10-30",
@@ -244,7 +277,8 @@
       "url": "https://www.sympla.com.br/evento/diretoria-formacao-em-ia-para-diretores-e-gestores-presencial-porto-alegre-rs/3624397",
       "venue": "Escola do Share",
       "why": "Imersão de um dia sobre IA na tomada de decisão e leitura de dados, voltada a líderes e gestores.",
-      "id": "diretoria-share-2026-11-26"
+      "id": "diretoria-share-2026-11-26",
+      "pick": false
     },
     {
       "addedAt": "2026-10-30",
@@ -270,7 +304,8 @@
       "url": "https://www.sympla.com.br/evento/esquenta-tdc-governanca-e-a-chave-para-o-futuro-da-ia-corporativa/3630267",
       "venue": "NAVI AI New Ventures, Tecnopuc",
       "why": "Segurança e governança para adotar IA em empresa grande, com palestra de product manager do Magalu e painel com o presidente do SecOps Summit.",
-      "id": "esquenta-tdc-governanca-2026-11-26"
+      "id": "esquenta-tdc-governanca-2026-11-26",
+      "pick": false
     },
     {
       "id": "technow-do-bem-2026",
@@ -322,7 +357,8 @@
       "uf": "EUA",
       "url": "https://reinvent.awsevents.com/",
       "why": "Maior evento de cloud do ano, com foco em IA agêntica. As keynotes ficam abertas online.",
-      "id": "aws-reinvent-2026"
+      "id": "aws-reinvent-2026",
+      "pick": false
     },
     {
       "addedAt": "2026-10-30",
@@ -348,7 +384,8 @@
       "url": "https://www.sympla.com.br/evento/workshop-pratico-ia-conecta-visao-estrategia-acao/3633076",
       "venue": "ACC · Associação Empresarial de Cachoeirinha",
       "why": "Workshop introdutório e mão na massa para criar assistentes de IA e automatizar pesquisas e tarefas recorrentes. Bom ponto de partida para quem não é de TI.",
-      "id": "ia-conecta-cachoeirinha-2026-12-03"
+      "id": "ia-conecta-cachoeirinha-2026-12-03",
+      "pick": false
     },
     {
       "addedAt": "2026-10-30",
@@ -373,7 +410,8 @@
       "url": "https://www.sympla.com.br/evento/meetup-devopsdays-poa/3628472",
       "venue": "UniSenac, Centro Histórico",
       "why": "Quatro palestras sobre DevOps, automação e cloud no dia a dia, com networking da comunidade gaúcha. Em 2026 substitui a edição completa do DevOpsDays POA.",
-      "id": "meetup-devopsdays-poa-2026"
+      "id": "meetup-devopsdays-poa-2026",
+      "pick": false
     },
     {
       "addedAt": "2026-10-30",
