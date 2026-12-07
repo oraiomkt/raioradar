@@ -1,36 +1,10 @@
 {
   "meta": {
-    "updatedAt": "2026-11-23",
-    "weekNote": "Semana cheia: governança de IA e dados na Fundatec (24), hackathon em Canoas (25 e 26), Technow do Bem gratuito (27) e, em dezembro, o TDC Experience (9 e 10). De meados de dezembro a fevereiro ainda não há eventos confirmados no RS em processos, energia e saneamento.",
-    "window": "2026-11-23 a 2027-02-23"
+    "updatedAt": "2026-12-07",
+    "weekNote": "Destaque da semana: o TDC Experience (9 e 10/12) e o Transformar Juntos RS, gratuito, sobre inovação na gestão pública (8 e 9/12). Para março já está confirmado o SecOps Summit; janeiro e fevereiro seguem sem eventos presenciais confirmados no RS em processos, energia e saneamento.",
+    "window": "2026-12-07 a 2027-03-07"
   },
   "events": [
-    {
-      "addedAt": "2026-10-30",
-      "audience": [
-        "ti"
-      ],
-      "city": "Porto Alegre",
-      "end": "2026-11-04",
-      "format": "presencial",
-      "km": 20,
-      "price": "a confirmar",
-      "short": "Esquenta TDC: IA Agêntica",
-      "source": "Sympla",
-      "start": "2026-11-04",
-      "themes": [
-        "ia",
-        "ti"
-      ],
-      "time": "19h–21h45",
-      "title": "Esquenta TDC · IA Agêntica na prática",
-      "uf": "RS",
-      "url": "https://www.sympla.com.br/evento/esquenta-tdc-ia-agentica-na-pratica-desafios-da-adocao-da-ia-que-decide-sozinha/3608669",
-      "venue": "Instituto Caldeira",
-      "why": "Palestra de um Java Champion (IBM) sobre agentes de IA e painel sobre levar IA da experimentação para a operação. Tem workshop de sistemas multiagentes da FIAP com vagas limitadas e inscrição separada.",
-      "id": "esquenta-tdc-ia-agentica-2026-11-04",
-      "pick": false
-    },
     {
       "id": "abpmp-bpm-day-rs-2026",
       "title": "BPM Day Rio Grande do Sul 2026 · ABPMP",
@@ -236,7 +210,7 @@
       "end": "2026-11-26",
       "format": "presencial",
       "km": 8,
-      "pick": true,
+      "pick": false,
       "price": "a confirmar",
       "priceNote": "hackathon com inscrição por e-mail até 16/11",
       "short": "CONIPC + Hackathon",
@@ -334,7 +308,7 @@
       "url": "https://technowdobem2026.eventize.com.br/",
       "source": "SUCESU-RS",
       "addedAt": "2026-11-16",
-      "pick": true
+      "pick": false
     },
     {
       "addedAt": "2026-10-30",
@@ -414,6 +388,32 @@
       "pick": false
     },
     {
+      "id": "transformar-juntos-rs-2026",
+      "title": "Transformar Juntos RS 2026 (Sebrae RS)",
+      "short": "Transformar Juntos RS",
+      "start": "2026-12-08",
+      "end": "2026-12-09",
+      "venue": "Espaço Guahyba – Instituto Caldeira (Rua Frederico Mentz, 1571)",
+      "city": "Porto Alegre",
+      "uf": "RS",
+      "km": 20,
+      "format": "presencial",
+      "price": "gratuito",
+      "priceNote": "inscrição prévia no site do Sebrae RS",
+      "themes": [
+        "inovacao",
+        "processos"
+      ],
+      "audience": [
+        "processos"
+      ],
+      "why": "Encontro sobre inovação na gestão pública municipal: desburocratização, compras governamentais e resiliência climática, com cases de prefeituras gaúchas. Vale para quem trabalha com processos e gestão no setor público ou atende prefeituras.",
+      "url": "https://conhecimento.sebraers.com.br/lp/transformar-juntos-rs",
+      "source": "Sebrae RS",
+      "addedAt": "2026-12-07",
+      "pick": true
+    },
+    {
       "addedAt": "2026-10-30",
       "audience": [
         "ti",
@@ -441,6 +441,87 @@
       "venue": "Centro de Eventos BarraShoppingSul",
       "why": "O maior evento de tecnologia do fim de ano no RS. Trilhas de arquiteturas com IA agêntica, engenharia orientada a dados, governança e liderança técnica, além de workshops e hub de mentorias.",
       "id": "tdc-experience-poa-2026"
+    },
+    {
+      "id": "abpmp-webinar-process-mining-2026-12-16",
+      "title": "ABPMP Educational Webinar: From Project to Capability – Making Process Mining Stick",
+      "short": "Webinar Process Mining",
+      "start": "2026-12-16",
+      "end": "2026-12-16",
+      "time": "16h (Brasília), ~40 min",
+      "venue": "Online",
+      "city": "Online",
+      "uf": "EUA",
+      "format": "online",
+      "price": "a confirmar",
+      "priceNote": "em inglês",
+      "themes": [
+        "processos",
+        "automacao"
+      ],
+      "audience": [
+        "processos"
+      ],
+      "why": "Sessão curta sobre como fazer a mineração de processos deixar de ser um projeto pontual e virar uma capacidade permanente da empresa. Para analistas e escritórios de processos que já usam ou estão avaliando process mining.",
+      "url": "https://www.abpmp.org/page/FreeWebinars",
+      "source": "ABPMP International",
+      "addedAt": "2026-12-07",
+      "pick": false
+    },
+    {
+      "id": "softsul-retrospectiva-2026-visao-2027",
+      "title": "SOFTSUL – Retrospectiva 2026 & Visão 2027",
+      "short": "SOFTSUL Visão 2027",
+      "start": "2026-12-16",
+      "end": "2026-12-16",
+      "time": "14h30–18h",
+      "venue": "Auditório Talento Empreendedor – Tecnopuc",
+      "city": "Porto Alegre",
+      "uf": "RS",
+      "km": 25,
+      "format": "presencial",
+      "price": "gratuito",
+      "priceNote": "vagas gerais limitadas; inscrição prévia no Sympla",
+      "themes": [
+        "ti",
+        "ia",
+        "inovacao"
+      ],
+      "audience": [
+        "ti"
+      ],
+      "why": "Encontro de fim de ano do setor de software gaúcho, com balanço de 2026, painel sobre os desafios de 2027 e palestra sobre o Plano Brasileiro de Inteligência Artificial. Bom para quem quer entender para onde vai o mercado de TI no RS.",
+      "url": "https://www.softsul.org.br/evento-de-final-de-ano-softsul-retrospectiva-2026-visao-2027/",
+      "source": "SOFTSUL",
+      "addedAt": "2026-12-07",
+      "pick": true
+    },
+    {
+      "id": "secops-summit-2027",
+      "title": "SecOps Summit 2027",
+      "short": "SecOps Summit",
+      "start": "2027-03-02",
+      "end": "2027-03-04",
+      "venue": "Centro de Eventos FIERGS",
+      "city": "Porto Alegre",
+      "uf": "RS",
+      "km": 15,
+      "format": "presencial",
+      "price": "pago",
+      "priceNote": "1 dia R$ 297; passaporte 3 dias R$ 397 (2º lote)",
+      "themes": [
+        "ti",
+        "ia",
+        "inovacao"
+      ],
+      "audience": [
+        "ti"
+      ],
+      "why": "Três dias sobre cibersegurança, operações de infraestrutura e governança de TI, com foco em liderança. Para quem cuida de segurança, infraestrutura ou riscos de tecnologia e quer atualização sem sair do RS.",
+      "url": "https://secopssummit.com.br/",
+      "source": "Site oficial / Brasil Inovador",
+      "addedAt": "2026-12-07",
+      "pick": true
     }
   ]
 }
