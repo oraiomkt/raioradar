@@ -1,68 +1,10 @@
 {
   "meta": {
-    "updatedAt": "2026-12-07",
-    "weekNote": "Destaque da semana: o TDC Experience (9 e 10/12) e o Transformar Juntos RS, gratuito, sobre inovação na gestão pública (8 e 9/12). Para março já está confirmado o SecOps Summit; janeiro e fevereiro seguem sem eventos presenciais confirmados no RS em processos, energia e saneamento.",
-    "window": "2026-12-07 a 2027-03-07"
+    "updatedAt": "2026-12-14",
+    "weekNote": "Destaque da semana: o encontro gratuito da SOFTSUL no Tecnopuc (16/12), com balanço de 2026 e o que vem em 2027 para a TI gaúcha, e o webinar da ABPMP sobre mineração de processos no mesmo dia. Janeiro e fevereiro seguem sem eventos presenciais confirmados no RS; em março, o SecOps Summit continua de pé.",
+    "window": "2026-12-14 a 2027-03-14"
   },
   "events": [
-    {
-      "id": "abpmp-bpm-day-rs-2026",
-      "title": "BPM Day Rio Grande do Sul 2026 · ABPMP",
-      "short": "BPM Day RS (ABPMP)",
-      "start": "2026-11-12",
-      "end": "2026-11-12",
-      "time": "9h–18h",
-      "venue": "Auditório Unisinos",
-      "city": "Porto Alegre",
-      "uf": "RS",
-      "km": 20,
-      "format": "presencial",
-      "price": "pago",
-      "priceNote": "1º lote gratuito (limitado); depois R$ 60–80; estudantes R$ 30",
-      "themes": [
-        "processos",
-        "ia",
-        "inovacao"
-      ],
-      "audience": [
-        "processos",
-        "ti"
-      ],
-      "why": "Encontro da ABPMP sobre gestão de processos com IA: como pessoas, processos e tecnologia constroem organizações mais eficientes. Cases de empresas, escritórios de processos e painéis com Unisinos, UFRGS e PUCRS. Para quem trabalha com processos, excelência operacional e transformação digital.",
-      "url": "https://www.sympla.com.br/evento/abpmp-bpm-day-rio-grande-do-sul/3607957",
-      "source": "Sympla",
-      "addedAt": "2026-10-30",
-      "pick": false
-    },
-    {
-      "id": "forum-iel-inovacao-poa-2026",
-      "title": "Fórum IEL de Inovação 2026 · Porto Alegre",
-      "short": "Fórum IEL de Inovação",
-      "start": "2026-11-12",
-      "end": "2026-11-12",
-      "time": "a partir das 13h",
-      "venue": "Teatro Fiergs, Av. Assis Brasil, 8.787",
-      "city": "Porto Alegre",
-      "uf": "RS",
-      "km": 12,
-      "format": "presencial",
-      "price": "a confirmar",
-      "priceNote": "inscrição no site do IEL-RS; também em Caxias do Sul (18/11) e Santa Maria (26/11)",
-      "themes": [
-        "inovacao",
-        "industria",
-        "processos"
-      ],
-      "audience": [
-        "processos",
-        "energia"
-      ],
-      "why": "Encontro do Sistema Fiergs sobre como transformar inovação e tecnologia em resultado concreto para a indústria. Bom para quem leva projetos de melhoria e eficiência para a operação. Cai no mesmo dia do BPM Day RS, então vale escolher um dos dois.",
-      "url": "https://edu.ielrs.org.br/forum-iel-inovacao/",
-      "source": "Jornal do Comércio",
-      "addedAt": "2026-10-31",
-      "pick": false
-    },
     {
       "id": "pmi-rs-summit-2026",
       "title": "PMI-RS Summit 2026: Human + IA",
@@ -411,7 +353,7 @@
       "url": "https://conhecimento.sebraers.com.br/lp/transformar-juntos-rs",
       "source": "Sebrae RS",
       "addedAt": "2026-12-07",
-      "pick": true
+      "pick": false
     },
     {
       "addedAt": "2026-10-30",
@@ -423,7 +365,7 @@
       "end": "2026-12-10",
       "format": "presencial",
       "km": 25,
-      "pick": true,
+      "pick": false,
       "price": "pago",
       "priceNote": "desconto para grupos corporativos",
       "short": "TDC Experience POA",
@@ -466,7 +408,7 @@
       "url": "https://www.abpmp.org/page/FreeWebinars",
       "source": "ABPMP International",
       "addedAt": "2026-12-07",
-      "pick": false
+      "pick": true
     },
     {
       "id": "softsul-retrospectiva-2026-visao-2027",
