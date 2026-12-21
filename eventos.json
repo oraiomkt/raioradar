@@ -1,118 +1,10 @@
 {
   "meta": {
-    "updatedAt": "2026-12-14",
-    "weekNote": "Destaque da semana: o encontro gratuito da SOFTSUL no Tecnopuc (16/12), com balanço de 2026 e o que vem em 2027 para a TI gaúcha, e o webinar da ABPMP sobre mineração de processos no mesmo dia. Janeiro e fevereiro seguem sem eventos presenciais confirmados no RS; em março, o SecOps Summit continua de pé.",
-    "window": "2026-12-14 a 2027-03-14"
+    "updatedAt": "2026-12-21",
+    "weekNote": "Destaques novos: a GTC Summit da NVIDIA em São Paulo (27–28/01), a maior conferência de IA da marca no país, e a estreia da GITEX AI LATAM (16–17/03). No RS, o SecOps Summit (2–4/03, FIERGS) segue confirmado; janeiro e fevereiro ainda estão sem eventos presenciais gaúchos de processos ou energia confirmados.",
+    "window": "2026-12-21 a 2027-03-21"
   },
   "events": [
-    {
-      "id": "pmi-rs-summit-2026",
-      "title": "PMI-RS Summit 2026: Human + IA",
-      "short": "PMI-RS Summit",
-      "start": "2026-11-13",
-      "end": "2026-11-14",
-      "venue": "Hub de Inovação do Tecnopuc",
-      "city": "Porto Alegre",
-      "uf": "RS",
-      "km": 20,
-      "format": "presencial",
-      "price": "pago",
-      "priceNote": "ingresso via Sympla",
-      "themes": [
-        "processos",
-        "ia",
-        "inovacao"
-      ],
-      "audience": [
-        "processos",
-        "ti"
-      ],
-      "why": "Encontro de gestão de projetos que discute como a IA muda o trabalho de quem lidera equipes e entrega resultados. Vale para gerentes de projetos, líderes de processos e de operação.",
-      "url": "https://www.sympla.com.br/evento/pmi-rs-summit-2026/3503520",
-      "source": "Sympla / PMI-RS",
-      "addedAt": "2026-10-30",
-      "pick": false
-    },
-    {
-      "addedAt": "2026-10-30",
-      "audience": [
-        "energia",
-        "processos"
-      ],
-      "city": "São Paulo",
-      "end": "2026-11-17",
-      "format": "presencial",
-      "km": 1100,
-      "pick": false,
-      "price": "a confirmar",
-      "short": "COBEE 2026",
-      "source": "Cenário Energia",
-      "start": "2026-11-16",
-      "themes": [
-        "energia",
-        "saneamento",
-        "ia"
-      ],
-      "title": "COBEE 2026 · Congresso Brasileiro de Eficiência Energética",
-      "uf": "SP",
-      "url": "https://cenarioenergia.com.br/2026/10/15/cobee-2026-debate-regulacao-e-tecnologias-para-eficiencia-energetica/",
-      "venue": "São Paulo",
-      "why": "Principal congresso de eficiência energética do país, promovido pela Abesco, com MME, Aneel e ENBPar. Debate gestão da demanda, IoT e IA aplicadas à energia, com participação de entidades do saneamento. Vale a viagem para quem trabalha com energia.",
-      "id": "cobee-2026"
-    },
-    {
-      "addedAt": "2026-10-30",
-      "audience": [
-        "processos",
-        "energia"
-      ],
-      "city": "Joinville",
-      "end": "2026-11-19",
-      "format": "presencial",
-      "km": 560,
-      "price": "a confirmar",
-      "priceNote": "seminários com ingresso à parte",
-      "short": "Expoindustrial Sul",
-      "source": "Sympla",
-      "start": "2026-11-16",
-      "themes": [
-        "industria",
-        "automacao",
-        "processos"
-      ],
-      "time": "a partir das 14h",
-      "title": "Expoindustrial Sul 2026",
-      "uf": "SC",
-      "url": "https://www.sympla.com.br/evento/expoindustrial-sul-2026/3486582",
-      "venue": "Expocentro Edmundo Doubrawa",
-      "why": "Feira de automação e Indústria 4.0 com seminário de manutenção e confiabilidade e o Encontro do Programa 5S e Excelência Operacional, bom para a frente de processos.",
-      "id": "expoindustrial-sul-2026",
-      "pick": false
-    },
-    {
-      "addedAt": "2026-10-30",
-      "audience": [
-        "ti"
-      ],
-      "city": "San Francisco",
-      "end": "2026-11-20",
-      "format": "online",
-      "price": "gratuito",
-      "priceNote": "acesso digital",
-      "short": "MS Ignite (online)",
-      "source": "Microsoft",
-      "start": "2026-11-17",
-      "themes": [
-        "ia",
-        "ti"
-      ],
-      "title": "Microsoft Ignite 2026 (transmissão online)",
-      "uf": "EUA",
-      "url": "https://ignite.microsoft.com/",
-      "why": "Conferência anual da Microsoft sobre IA, Azure e segurança. A participação virtual é gratuita e serve bem para quem estuda Azure ou leva IA para a empresa.",
-      "id": "microsoft-ignite-2026",
-      "pick": false
-    },
     {
       "id": "fundatec-ia-dados-sensiveis-governanca-2026",
       "title": "IA & Dados Sensíveis: O Desafio da Governança",
@@ -408,7 +300,7 @@
       "url": "https://www.abpmp.org/page/FreeWebinars",
       "source": "ABPMP International",
       "addedAt": "2026-12-07",
-      "pick": true
+      "pick": false
     },
     {
       "id": "softsul-retrospectiva-2026-visao-2027",
@@ -436,6 +328,33 @@
       "url": "https://www.softsul.org.br/evento-de-final-de-ano-softsul-retrospectiva-2026-visao-2027/",
       "source": "SOFTSUL",
       "addedAt": "2026-12-07",
+      "pick": false
+    },
+    {
+      "id": "gtc-summit-sao-paulo-2027",
+      "title": "NVIDIA GTC Summit São Paulo 2027",
+      "short": "GTC Summit SP",
+      "start": "2027-01-27",
+      "end": "2027-01-28",
+      "venue": "Transamerica Expo Center",
+      "city": "São Paulo",
+      "uf": "SP",
+      "km": 1130,
+      "format": "presencial",
+      "price": "a confirmar",
+      "priceNote": "dia 27: treinamentos pagos; dia 28: conferência (inscrição obrigatória)",
+      "themes": [
+        "ia",
+        "ti",
+        "inovacao"
+      ],
+      "audience": [
+        "ti"
+      ],
+      "why": "A principal conferência de IA da NVIDIA no Brasil, com um dia de treinamentos práticos e um dia de palestras sobre IA generativa, infraestrutura e computação acelerada. Vale a viagem para quem trabalha com dados e IA e quer ver de perto para onde a tecnologia está indo.",
+      "url": "https://www.nvidia.com/pt-br/gtc-summit/",
+      "source": "Site oficial (NVIDIA)",
+      "addedAt": "2026-12-21",
       "pick": true
     },
     {
@@ -463,6 +382,33 @@
       "url": "https://secopssummit.com.br/",
       "source": "Site oficial / Brasil Inovador",
       "addedAt": "2026-12-07",
+      "pick": true
+    },
+    {
+      "id": "gitex-ai-latam-2027",
+      "title": "GITEX AI LATAM 2027",
+      "short": "GITEX AI LATAM",
+      "start": "2027-03-16",
+      "end": "2027-03-17",
+      "venue": "Distrito Anhembi",
+      "city": "São Paulo",
+      "uf": "SP",
+      "km": 1130,
+      "format": "presencial",
+      "price": "a confirmar",
+      "themes": [
+        "ia",
+        "ti",
+        "inovacao"
+      ],
+      "audience": [
+        "ti",
+        "processos"
+      ],
+      "why": "Primeira edição latino-americana da GITEX, uma das maiores feiras de tecnologia do mundo, com foco em IA, startups e transformação digital. Bom para quem quer ver soluções, fornecedores e tendências num só lugar e fazer contatos com empresas de vários países.",
+      "url": "https://gitexlatam.com/",
+      "source": "Prefeitura de SP / Canaltech / Visite São Paulo",
+      "addedAt": "2026-12-21",
       "pick": true
     }
   ]
