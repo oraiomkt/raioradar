@@ -1,149 +1,10 @@
 {
   "meta": {
-    "updatedAt": "2026-12-21",
-    "weekNote": "Destaques novos: a GTC Summit da NVIDIA em São Paulo (27–28/01), a maior conferência de IA da marca no país, e a estreia da GITEX AI LATAM (16–17/03). No RS, o SecOps Summit (2–4/03, FIERGS) segue confirmado; janeiro e fevereiro ainda estão sem eventos presenciais gaúchos de processos ou energia confirmados.",
-    "window": "2026-12-21 a 2027-03-21"
+    "updatedAt": "2026-12-28",
+    "weekNote": "Destaque da semana: março encheu, com o Microsoft Frontier Tour em São Paulo (24/03, gratuito), a Smart City Expo Curitiba (17–19/03) e a Fimec em Novo Hamburgo (9–11/03). No RS, janeiro e fevereiro seguem fracos: só achamos o Summer With Innovation, em Pelotas, e ainda não há datas de eventos gaúchos de processos, energia ou saneamento.",
+    "window": "2026-12-28 a 2027-03-28"
   },
   "events": [
-    {
-      "id": "fundatec-ia-dados-sensiveis-governanca-2026",
-      "title": "IA & Dados Sensíveis: O Desafio da Governança",
-      "short": "IA e dados sensíveis",
-      "start": "2026-11-24",
-      "end": "2026-11-24",
-      "time": "19h–21h",
-      "venue": "Fundatec (Rua Prof. Cristiano Fischer, 2012, Partenon)",
-      "city": "Porto Alegre",
-      "uf": "RS",
-      "km": 27,
-      "format": "presencial",
-      "price": "a confirmar",
-      "priceNote": "inscrição pela Sympla",
-      "themes": [
-        "ia",
-        "ti",
-        "processos"
-      ],
-      "audience": [
-        "ti",
-        "processos"
-      ],
-      "why": "Noite curta para quem precisa colocar regras no uso de IA dentro da empresa: aspectos jurídicos, governança de IA e governança de dados, com painel de empresas gaúchas de software. Bom para gestores de TI, dados e compliance.",
-      "url": "https://www.sympla.com.br/evento/ia-dados-sensiveis-o-desafio-da-governanca/3646178",
-      "source": "Sympla",
-      "addedAt": "2026-11-23",
-      "pick": false
-    },
-    {
-      "addedAt": "2026-10-30",
-      "audience": [
-        "processos",
-        "ti"
-      ],
-      "city": "Canoas",
-      "end": "2026-11-26",
-      "format": "presencial",
-      "km": 8,
-      "pick": false,
-      "price": "a confirmar",
-      "priceNote": "hackathon com inscrição por e-mail até 16/11",
-      "short": "CONIPC + Hackathon",
-      "source": "Sympla",
-      "start": "2026-11-25",
-      "themes": [
-        "saneamento",
-        "inovacao",
-        "ti"
-      ],
-      "title": "CONIPC Brasil 2026 + Hackathon Cidades Sábias",
-      "uf": "RS",
-      "url": "https://www.sympla.com.br/evento/hackathon-cidades-sabias/3608159",
-      "venue": "ParkShopping Canoas",
-      "why": "Congresso sobre PPPs e concessões municipais com prefeitos, concessionárias e investidores, tema direto para o saneamento. No dia 25 acontece o hackathon da prefeitura, com eixos de infraestrutura inteligente e transformação digital.",
-      "id": "conipc-hackathon-canoas-2026"
-    },
-    {
-      "addedAt": "2026-10-30",
-      "audience": [
-        "processos"
-      ],
-      "city": "Porto Alegre",
-      "end": "2026-11-26",
-      "format": "presencial",
-      "km": 20,
-      "price": "pago",
-      "short": "DiretorIA (Share)",
-      "source": "Sympla",
-      "start": "2026-11-26",
-      "themes": [
-        "ia",
-        "processos"
-      ],
-      "time": "9h–17h",
-      "title": "DiretorIA · Formação em IA para gestores",
-      "uf": "RS",
-      "url": "https://www.sympla.com.br/evento/diretoria-formacao-em-ia-para-diretores-e-gestores-presencial-porto-alegre-rs/3624397",
-      "venue": "Escola do Share",
-      "why": "Imersão de um dia sobre IA na tomada de decisão e leitura de dados, voltada a líderes e gestores.",
-      "id": "diretoria-share-2026-11-26",
-      "pick": false
-    },
-    {
-      "addedAt": "2026-10-30",
-      "audience": [
-        "ti",
-        "processos"
-      ],
-      "city": "Porto Alegre",
-      "end": "2026-11-26",
-      "format": "presencial",
-      "km": 22,
-      "price": "a confirmar",
-      "short": "Esquenta TDC: Governança IA",
-      "source": "Sympla",
-      "start": "2026-11-26",
-      "themes": [
-        "ia",
-        "ti"
-      ],
-      "time": "18h–20h",
-      "title": "Esquenta TDC · Governança é a chave para a IA corporativa?",
-      "uf": "RS",
-      "url": "https://www.sympla.com.br/evento/esquenta-tdc-governanca-e-a-chave-para-o-futuro-da-ia-corporativa/3630267",
-      "venue": "NAVI AI New Ventures, Tecnopuc",
-      "why": "Segurança e governança para adotar IA em empresa grande, com palestra de product manager do Magalu e painel com o presidente do SecOps Summit.",
-      "id": "esquenta-tdc-governanca-2026-11-26",
-      "pick": false
-    },
-    {
-      "id": "technow-do-bem-2026",
-      "title": "Technow do Bem 2026 (SUCESU-RS)",
-      "short": "Technow do Bem",
-      "start": "2026-11-27",
-      "end": "2026-11-27",
-      "time": "9h–18h",
-      "venue": "Fundação Pão dos Pobres (Rua da República, 801)",
-      "city": "Porto Alegre",
-      "uf": "RS",
-      "km": 22,
-      "format": "presencial",
-      "price": "gratuito",
-      "priceNote": "inscrição até 23/11",
-      "themes": [
-        "ia",
-        "ti",
-        "inovacao"
-      ],
-      "audience": [
-        "ti",
-        "processos"
-      ],
-      "why": "Dia de palestras e painéis sobre inteligência artificial, com a premiação dos projetos do Hackathon do Bem e a inauguração de um hub de inovação social. Bom para quem trabalha com TI e quer ver tecnologia aplicada a impacto social, com networking do ecossistema gaúcho.",
-      "url": "https://technowdobem2026.eventize.com.br/",
-      "source": "SUCESU-RS",
-      "addedAt": "2026-11-16",
-      "pick": false
-    },
     {
       "addedAt": "2026-10-30",
       "audience": [
@@ -331,6 +192,58 @@
       "pick": false
     },
     {
+      "id": "google-cloud-foundations-2027",
+      "title": "Google Cloud Foundations 2027",
+      "short": "Google Cloud Foundations",
+      "start": "2027-01-13",
+      "end": "2027-01-13",
+      "time": "15h–16h30",
+      "venue": "Online",
+      "city": "Online",
+      "uf": "EUA",
+      "format": "online",
+      "price": "a confirmar",
+      "priceNote": "veja idioma e condições na inscrição",
+      "themes": [
+        "ti",
+        "ia"
+      ],
+      "audience": [
+        "ti"
+      ],
+      "why": "Introdução ao Google Cloud em uma tarde, com demonstrações ao vivo e laboratórios práticos de nuvem e IA. Bom para quem está começando em cloud ou quer conhecer a plataforma antes de escolher uma.",
+      "url": "https://cloudonair.withgoogle.com/events/google-cloud-foundations-2027",
+      "source": "Google Cloud",
+      "addedAt": "2026-12-28",
+      "pick": false
+    },
+    {
+      "id": "summer-with-innovation-pelotas-2027",
+      "title": "Summer With Innovation 2027 (Pelotas Parque Tecnológico)",
+      "short": "Summer With Innovation",
+      "start": "2027-01-15",
+      "end": "2027-02-25",
+      "venue": "Pelotas Parque Tecnológico",
+      "city": "Pelotas",
+      "uf": "RS",
+      "km": 285,
+      "format": "hibrido",
+      "price": "gratuito",
+      "priceNote": "confira as inscrições no site do parque",
+      "themes": [
+        "inovacao"
+      ],
+      "audience": [
+        "ti",
+        "processos"
+      ],
+      "why": "Programa de verão com mentorias, oficinas presenciais e online, lives e encontros de networking. Vale para quem está tirando um negócio do papel ou quer estruturar melhor uma pequena empresa, e é uma das poucas opções gaúchas no período de férias.",
+      "url": "https://pelotasparquetecnologico.com.br/",
+      "source": "Pelotas Parque Tecnológico / Jornal do Comércio",
+      "addedAt": "2026-12-28",
+      "pick": false
+    },
+    {
       "id": "gtc-summit-sao-paulo-2027",
       "title": "NVIDIA GTC Summit São Paulo 2027",
       "short": "GTC Summit SP",
@@ -341,8 +254,8 @@
       "uf": "SP",
       "km": 1130,
       "format": "presencial",
-      "price": "a confirmar",
-      "priceNote": "dia 27: treinamentos pagos; dia 28: conferência (inscrição obrigatória)",
+      "price": "gratuito",
+      "priceNote": "conferência (28/01) gratuita com inscrição; treinamentos (27/01) de R$ 216 a R$ 432",
       "themes": [
         "ia",
         "ti",
@@ -356,6 +269,31 @@
       "source": "Site oficial (NVIDIA)",
       "addedAt": "2026-12-21",
       "pick": true
+    },
+    {
+      "id": "energyear-brasil-2027",
+      "title": "Energyear Brasil 2027",
+      "short": "Energyear Brasil",
+      "start": "2027-02-24",
+      "end": "2027-02-24",
+      "venue": "Sheraton São Paulo WTC",
+      "city": "São Paulo",
+      "uf": "SP",
+      "km": 1130,
+      "format": "hibrido",
+      "price": "pago",
+      "priceNote": "presencial US$ 399 até 08/01, depois US$ 599 a 799; virtual a partir de US$ 149",
+      "themes": [
+        "energia"
+      ],
+      "audience": [
+        "energia"
+      ],
+      "why": "Congresso de um dia que reúne empresas, investidores e governo para discutir os rumos do setor elétrico brasileiro. Faz mais sentido para quem trabalha com projetos, negócios ou regulação em energia. Há opção de acompanhar à distância.",
+      "url": "https://energyear.com/en/brasil/",
+      "source": "Site oficial (Energyear)",
+      "addedAt": "2026-12-28",
+      "pick": false
     },
     {
       "id": "secops-summit-2027",
@@ -385,6 +323,85 @@
       "pick": true
     },
     {
+      "id": "fimec-2027",
+      "title": "Fimec 2027 (50ª edição)",
+      "short": "Fimec",
+      "start": "2027-03-09",
+      "end": "2027-03-11",
+      "time": "13h–20h (dia 11 até 19h)",
+      "venue": "Fenac",
+      "city": "Novo Hamburgo",
+      "uf": "RS",
+      "km": 22,
+      "format": "presencial",
+      "price": "gratuito",
+      "priceNote": "credenciamento antecipado, para profissionais do setor",
+      "themes": [
+        "industria",
+        "automacao"
+      ],
+      "audience": [
+        "processos"
+      ],
+      "why": "Feira de máquinas, componentes e tecnologia para couro e calçados, com linhas de produção funcionando ao vivo. Boa chance de ver processo industrial e automação de perto, para quem trabalha na cadeia calçadista ou fornece para ela.",
+      "url": "https://www.fimec.com.br/",
+      "source": "Site oficial / Abrameq",
+      "addedAt": "2026-12-28",
+      "pick": false
+    },
+    {
+      "id": "nvidia-gtc-2027-keynote-online",
+      "title": "NVIDIA GTC 2027 (keynote online)",
+      "short": "NVIDIA GTC (online)",
+      "start": "2027-03-15",
+      "end": "2027-03-15",
+      "venue": "Online",
+      "city": "San Jose",
+      "uf": "EUA",
+      "format": "online",
+      "price": "gratuito",
+      "priceNote": "keynote ao vivo sem inscrição; em inglês",
+      "themes": [
+        "ia",
+        "ti"
+      ],
+      "audience": [
+        "ti"
+      ],
+      "why": "Transmissão da palestra de abertura da principal conferência mundial da NVIDIA, em que a empresa costuma mostrar suas novidades em IA. Para quem acompanha dados, IA e infraestrutura e quer se atualizar sem sair de casa.",
+      "url": "https://www.nvidia.com/gtc/",
+      "source": "Site oficial (NVIDIA)",
+      "addedAt": "2026-12-28",
+      "pick": false
+    },
+    {
+      "id": "plastico-brasil-2027",
+      "title": "Plástico Brasil 2027",
+      "short": "Plástico Brasil",
+      "start": "2027-03-15",
+      "end": "2027-03-19",
+      "time": "11h–20h (sexta até 19h)",
+      "venue": "São Paulo Expo",
+      "city": "São Paulo",
+      "uf": "SP",
+      "km": 1130,
+      "format": "presencial",
+      "price": "pago",
+      "priceNote": "R$ 85 online; R$ 100 na bilheteria",
+      "themes": [
+        "industria",
+        "automacao"
+      ],
+      "audience": [
+        "processos"
+      ],
+      "why": "Grande feira de máquinas e tecnologia para a indústria do plástico, com espaço para indústria 4.0 e reciclagem. Vale a viagem para quem cuida de produção, manutenção ou melhoria de processos nesse setor.",
+      "url": "https://www.plasticobrasil.com.br/",
+      "source": "Site oficial",
+      "addedAt": "2026-12-28",
+      "pick": false
+    },
+    {
       "id": "gitex-ai-latam-2027",
       "title": "GITEX AI LATAM 2027",
       "short": "GITEX AI LATAM",
@@ -409,6 +426,63 @@
       "url": "https://gitexlatam.com/",
       "source": "Prefeitura de SP / Canaltech / Visite São Paulo",
       "addedAt": "2026-12-21",
+      "pick": false
+    },
+    {
+      "id": "smart-city-expo-curitiba-2027",
+      "title": "Smart City Expo Curitiba 2027",
+      "short": "Smart City Expo Curitiba",
+      "start": "2027-03-17",
+      "end": "2027-03-19",
+      "venue": "Arena da Baixada",
+      "city": "Curitiba",
+      "uf": "PR",
+      "km": 700,
+      "format": "presencial",
+      "price": "pago",
+      "priceNote": "a partir de R$ 100; confira no site",
+      "themes": [
+        "inovacao",
+        "ia",
+        "ti"
+      ],
+      "audience": [
+        "ti",
+        "processos",
+        "energia"
+      ],
+      "why": "Um dos maiores encontros do país sobre cidades inteligentes, com congresso e área de exposição sobre tecnologia, gestão pública e mobilidade. Indicado para quem trabalha em prefeituras, concessionárias ou empresas que atendem o setor público.",
+      "url": "https://smartcityexpocuritiba.com/",
+      "source": "Site e canal oficiais",
+      "addedAt": "2026-12-28",
+      "pick": true
+    },
+    {
+      "id": "microsoft-frontier-tour-sao-paulo-2027",
+      "title": "Microsoft Frontier Tour São Paulo 2027 (antigo AI Tour)",
+      "short": "Microsoft Frontier Tour",
+      "start": "2027-03-24",
+      "end": "2027-03-24",
+      "venue": "Local a confirmar",
+      "city": "São Paulo",
+      "uf": "SP",
+      "km": 1130,
+      "format": "presencial",
+      "price": "gratuito",
+      "priceNote": "inscrições ainda não abertas; dá para pedir aviso no site",
+      "themes": [
+        "ia",
+        "ti",
+        "inovacao"
+      ],
+      "audience": [
+        "ti",
+        "processos"
+      ],
+      "why": "Um dia inteiro e gratuito da Microsoft sobre uso de IA nas empresas, na série que antes se chamava AI Tour. Para gestores e profissionais de TI que já usam ou avaliam as ferramentas da marca. Espere a confirmação da vaga antes de comprar passagem.",
+      "url": "https://frontiertour.microsoft.com/flow/microsoft/tour/notifymesaopaulo/page/notifyme",
+      "source": "Site oficial (Microsoft)",
+      "addedAt": "2026-12-28",
       "pick": true
     }
   ]
